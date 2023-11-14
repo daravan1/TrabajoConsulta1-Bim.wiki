@@ -1,3 +1,2 @@
-# Consulta Programación Funcional y Reactiva
- Dara Van Gijsel
+Consulta Dara Van Gijsel Semana 6
 
