@@ -15,8 +15,8 @@ Donde:
 
 1. El tipo de dato que devolverá la función integración
 
-La función devolverá un dato de tipo Double resultado de la integración.
+La función devolverá un valor de tipo Double resultado de la integración.
 
 2. ¿Cuáles son los parámetros que recibe la función?
 
-La función recibe a otra funcion que a su vez recibe un Double y devuelve un Double; un dato de tipo Double y un segundo dato de tipo Double.
+La función recibe como parámetro a una funcion sin nombre que a su vez recibe como parametro un Double y devuelve un Double; un dato de tipo Double llamado "a" y un segundo dato de tipo Double llamado "b".
